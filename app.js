@@ -194,6 +194,7 @@
     return 'no';
   }
   const words = (s) => expand(norm(s)).replace(/[^a-z0-9' ]/g, ' ').split(/\s+/).filter(Boolean);
+
   function lcsMatch(a, b) { // returns boolean array for a: is a[i] part of the LCS with b
     const m = a.length; const n = b.length; const d = Array.from({ length: m + 1 }, () => new Array(n + 1).fill(0));
     for (let i = m - 1; i >= 0; i--) for (let j = n - 1; j >= 0; j--) d[i][j] = a[i] === b[j] ? d[i + 1][j + 1] + 1 : Math.max(d[i + 1][j], d[i][j + 1]);
