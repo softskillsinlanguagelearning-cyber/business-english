@@ -167,8 +167,8 @@ button { font: inherit; color: inherit; }
 @keyframes bob { 50% { transform: translateY(-5px); } }
 
 .skilly { width: 1.6em; height: 1.6em; vertical-align: -0.35em; background: #fff; border-radius: 8px; padding: 1px; object-fit: contain; }
-.skilly.big { width: 52px; height: 52px; border-radius: 12px; padding: 3px; vertical-align: middle; }
-.qcard .qi { line-height: 1; }
+.skilly.big { width: 28px; height: 28px; border-radius: 7px; padding: 1px; vertical-align: middle; }
+.qcard .qi { line-height: 1; height: 28px; display: flex; align-items: center; }
 .footer { text-align: center; color: var(--muted); font-size: 13px; font-weight: 700; margin-top: 30px; }
 
 /* ---------- generic page ---------- */
