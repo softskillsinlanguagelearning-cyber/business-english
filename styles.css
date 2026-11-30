@@ -402,7 +402,8 @@ textarea.input { min-height: 96px; resize: vertical; }
   .qcard { padding: 10px; }
   .fc-text { font-size: 24px; }
   .prompt { font-size: 23px; }
-  .node .here { display: none; }
+  .node .here { width: 44px; height: 54px; right: -48px; top: 12px; border-radius: 12px; }
+  .node.left .here { left: -48px; }
 }
 @media (max-width: 380px) {
   .brand h1 { font-size: 16px; }
